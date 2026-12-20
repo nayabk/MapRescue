@@ -1,0 +1,28 @@
+{
+  "name": "beacon-sar-rescue-ops",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Missing Person Search & Rescue Operations Web App with Google Satellite Maps, Touch/Mouse Area Highlighting, Terrain Discovery, SQLite Persistence, and Social Sharing",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:server": "node server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}
